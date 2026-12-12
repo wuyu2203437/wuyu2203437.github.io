@@ -23,7 +23,7 @@ description: >- # used by seo meta and the atom feed
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://cosmoecho.github.io"
+url: "https://wuyu2203437.github.io"
 
 github:
   username: wuyu2203437 # change to your GitHub username
@@ -129,10 +129,10 @@ comments:
     issue_term: # < url | pathname | title | ...>
   # Giscus options › https://giscus.app
   giscus:
-    repo: wuyu2203437/CosmoEcho.github.io
-    repo_id: R_kgDOWQybMg
+    repo: wuyu2203437/wuyu2203437.github.io
+    repo_id: R_kgDOWQ2ebg
     category: Announcements
-    category_id: DIC_kwDOWQybMs4DNTIt
+    category_id: DIC_kwDOWQ2ebs4DNTVO
     mapping: pathname
     strict: "0"
     input_position: bottom
