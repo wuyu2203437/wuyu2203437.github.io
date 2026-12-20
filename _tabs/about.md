@@ -17,3 +17,5 @@ comment: false
 ## 联系我
 
 - 邮件：CosmoEcho@163.com（最可靠）
+
+![email](../assets/img/email.png)
